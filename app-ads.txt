@@ -1,0 +1,8 @@
+# app-ads.txt for Puzzle Infinity
+# https://developer.apple.com/app/id6848546523
+#
+# AppLovin MAX authorizes this domain to sell the app's ad inventory.
+# Get the Publisher ID from the AppLovin dashboard: Account -> General -> Publisher ID.
+# Then uncomment the line below and replace PUBLISHER_ID:
+#
+# applovin.com, PUBLISHER_ID, DIRECT
